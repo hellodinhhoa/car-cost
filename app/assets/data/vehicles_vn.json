@@ -1,0 +1,401 @@
+{
+  "version": 1,
+  "brands": [
+    {
+      "id": "toyota",
+      "name": "Toyota",
+      "models": [
+        {
+          "id": "toyota-vios",
+          "name": "Vios",
+          "segment": "sedan",
+          "variants": [
+            {
+              "id": "toyota-vios-15g-cvt",
+              "name": "1.5G CVT",
+              "listPriceVnd": 498000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 5.9
+            },
+            {
+              "id": "toyota-vios-gr-s",
+              "name": "GR-S 1.5 CVT",
+              "listPriceVnd": 629000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 6.2
+            }
+          ]
+        },
+        {
+          "id": "toyota-corolla-cross",
+          "name": "Corolla Cross",
+          "segment": "suv",
+          "variants": [
+            {
+              "id": "toyota-corolla-cross-18v",
+              "name": "1.8V",
+              "listPriceVnd": 820000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 6.8
+            },
+            {
+              "id": "toyota-corolla-cross-18hybrid",
+              "name": "1.8 Hybrid",
+              "listPriceVnd": 950000000,
+              "fuelType": "hybrid",
+              "fuelConsumption": 4.5
+            }
+          ]
+        },
+        {
+          "id": "toyota-fortuner",
+          "name": "Fortuner",
+          "segment": "suv",
+          "variants": [
+            {
+              "id": "toyota-fortuner-24g-4x2",
+              "name": "2.4G 4x2 AT",
+              "listPriceVnd": 1195000000,
+              "fuelType": "diesel",
+              "fuelConsumption": 7.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honda",
+      "name": "Honda",
+      "models": [
+        {
+          "id": "honda-city",
+          "name": "City",
+          "segment": "sedan",
+          "variants": [
+            {
+              "id": "honda-city-g",
+              "name": "G",
+              "listPriceVnd": 559000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 5.8
+            },
+            {
+              "id": "honda-city-rs",
+              "name": "RS",
+              "listPriceVnd": 629000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 6.0
+            }
+          ]
+        },
+        {
+          "id": "honda-crv",
+          "name": "CR-V",
+          "segment": "suv",
+          "variants": [
+            {
+              "id": "honda-crv-l",
+              "name": "L",
+              "listPriceVnd": 1098000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 7.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hyundai",
+      "name": "Hyundai",
+      "models": [
+        {
+          "id": "hyundai-accent",
+          "name": "Accent",
+          "segment": "sedan",
+          "variants": [
+            {
+              "id": "hyundai-accent-15at",
+              "name": "1.5 AT",
+              "listPriceVnd": 479000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 5.7
+            }
+          ]
+        },
+        {
+          "id": "hyundai-tucson",
+          "name": "Tucson",
+          "segment": "suv",
+          "variants": [
+            {
+              "id": "hyundai-tucson-16tgdi",
+              "name": "1.6 TGDI",
+              "listPriceVnd": 769000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 7.0
+            }
+          ]
+        },
+        {
+          "id": "hyundai-creta",
+          "name": "Creta",
+          "segment": "suv",
+          "variants": [
+            {
+              "id": "hyundai-creta-15at",
+              "name": "1.5 AT",
+              "listPriceVnd": 640000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 6.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kia",
+      "name": "Kia",
+      "models": [
+        {
+          "id": "kia-k3",
+          "name": "K3",
+          "segment": "sedan",
+          "variants": [
+            {
+              "id": "kia-k3-16at",
+              "name": "1.6 AT",
+              "listPriceVnd": 529000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 6.1
+            }
+          ]
+        },
+        {
+          "id": "kia-seltos",
+          "name": "Seltos",
+          "segment": "suv",
+          "variants": [
+            {
+              "id": "kia-seltos-15at",
+              "name": "1.5 AT",
+              "listPriceVnd": 639000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 6.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mazda",
+      "name": "Mazda",
+      "models": [
+        {
+          "id": "mazda-3",
+          "name": "3",
+          "segment": "sedan",
+          "variants": [
+            {
+              "id": "mazda-3-15at",
+              "name": "1.5 AT",
+              "listPriceVnd": 669000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 6.3
+            }
+          ]
+        },
+        {
+          "id": "mazda-cx-5",
+          "name": "CX-5",
+          "segment": "suv",
+          "variants": [
+            {
+              "id": "mazda-cx-5-20at",
+              "name": "2.0 AT",
+              "listPriceVnd": 859000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 7.1
+            },
+            {
+              "id": "mazda-cx-5-25at",
+              "name": "2.5 AT",
+              "listPriceVnd": 999000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 7.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ford",
+      "name": "Ford",
+      "models": [
+        {
+          "id": "ford-ranger",
+          "name": "Ranger",
+          "segment": "pickup",
+          "variants": [
+            {
+              "id": "ford-ranger-xl",
+              "name": "XL 2.0 AT 4x2",
+              "listPriceVnd": 799000000,
+              "fuelType": "diesel",
+              "fuelConsumption": 8.2
+            },
+            {
+              "id": "ford-ranger-wildtrak",
+              "name": "Wildtrak 2.0 Bi-Turbo",
+              "listPriceVnd": 1059000000,
+              "fuelType": "diesel",
+              "fuelConsumption": 8.5
+            }
+          ]
+        },
+        {
+          "id": "ford-territory",
+          "name": "Territory",
+          "segment": "suv",
+          "variants": [
+            {
+              "id": "ford-territory-trend",
+              "name": "Trend",
+              "listPriceVnd": 822000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 7.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vinfast",
+      "name": "VinFast",
+      "models": [
+        {
+          "id": "vinfast-vf3",
+          "name": "VF 3",
+          "segment": "mini",
+          "variants": [
+            {
+              "id": "vinfast-vf3-plus",
+              "name": "Plus",
+              "listPriceVnd": 299000000,
+              "fuelType": "electric",
+              "fuelConsumption": 15.0
+            }
+          ]
+        },
+        {
+          "id": "vinfast-vf5",
+          "name": "VF 5",
+          "segment": "suv",
+          "variants": [
+            {
+              "id": "vinfast-vf5-plus",
+              "name": "Plus",
+              "listPriceVnd": 529000000,
+              "fuelType": "electric",
+              "fuelConsumption": 18.0
+            }
+          ]
+        },
+        {
+          "id": "vinfast-vf8",
+          "name": "VF 8",
+          "segment": "suv",
+          "variants": [
+            {
+              "id": "vinfast-vf8-eco",
+              "name": "Eco",
+              "listPriceVnd": 1099000000,
+              "fuelType": "electric",
+              "fuelConsumption": 22.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mitsubishi",
+      "name": "Mitsubishi",
+      "models": [
+        {
+          "id": "mitsubishi-xpander",
+          "name": "Xpander",
+          "segment": "mpv",
+          "variants": [
+            {
+              "id": "mitsubishi-xpander-mt",
+              "name": "MT",
+              "listPriceVnd": 555000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 6.8
+            },
+            {
+              "id": "mitsubishi-xpander-cross",
+              "name": "Cross",
+              "listPriceVnd": 698000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 7.0
+            }
+          ]
+        },
+        {
+          "id": "mitsubishi-outlander",
+          "name": "Outlander",
+          "segment": "suv",
+          "variants": [
+            {
+              "id": "mitsubishi-outlander-premium",
+              "name": "Premium",
+              "listPriceVnd": 825000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 7.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suzuki",
+      "name": "Suzuki",
+      "models": [
+        {
+          "id": "suzuki-xl7",
+          "name": "XL7",
+          "segment": "mpv",
+          "variants": [
+            {
+              "id": "suzuki-xl7-at",
+              "name": "AT",
+              "listPriceVnd": 599000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 6.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bmw",
+      "name": "BMW",
+      "models": [
+        {
+          "id": "bmw-320i",
+          "name": "320i",
+          "segment": "sedan",
+          "variants": [
+            {
+              "id": "bmw-320i-sport",
+              "name": "Sport",
+              "listPriceVnd": 1799000000,
+              "fuelType": "gasoline",
+              "fuelConsumption": 7.8
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
